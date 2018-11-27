@@ -4,6 +4,7 @@
 * [Coding in the Open (Open Source)](https://github.com/devops-workflow/README/wiki/Coding-in-the-Open-(Open-Source))
 * [Containers](https://github.com/devops-workflow/README/wiki/Containers)
 * [DNS](https://github.com/devops-workflow/README/wiki/DNS)
+* [Python Packages](https://github.com/devops-workflow/README/wiki/Python-Packages)
 * [Terraform Modules](https://github.com/devops-workflow/README/wiki/Terraform-Modules)
 * [Versioning](https://github.com/devops-workflow/README/wiki/Versioning)
 * [Workflows](https://github.com/devops-workflow/README/wiki/Workflows)
